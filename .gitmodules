@@ -1,0 +1,12 @@
+[submodule "Drivers/SHT40"]
+	path = Drivers/SHT40
+	url = git@killobyte.es:croppy/sht40.git
+	branch = main
+[submodule "Drivers/SH1106"]
+	path = Drivers/SH1106
+	url = git@killobyte.es:croppy/sh1106.git
+	branch = main
+[submodule "Drivers/TSL2591"]
+	path = Drivers/TSL2591
+	url = git@killobyte.es:croppy/tsl2591.git
+	branch = main
